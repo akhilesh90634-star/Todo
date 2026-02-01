@@ -1,0 +1,184 @@
+
+.whole{
+    background-color: aqua;
+    height: 100vh;
+}
+
+.subwhole{
+  /* border: solid black; */
+}
+
+.whole h1{
+    color: brown;
+    margin: 0px;
+    text-align: center;
+
+}
+
+
+.text1{
+    width: 500px;
+    height: 35px;
+    border-radius: 10px;
+
+}
+
+.container{
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+    padding: 0px;
+    gap: 10px;
+}
+
+
+.editForm{
+    border: 2px solid black;
+    width: 300px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%); */
+    gap: 10px;
+}
+.editContainer{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(117, 117, 117);
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+
+
+/* Main container */
+/* .whole {
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.whole h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+} */
+
+/* Form */
+.content {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.content input[type="text"],
+.content input[type="time"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.content input[type="text"]:focus,
+.content input[type="time"]:focus {
+  border-color: #4b7bec;
+}
+
+/* .text1 {
+  flex: 1;
+} */
+
+.content input[type="submit"] {
+  padding: 10px 16px;
+  border: none;
+  background: #4b7bec;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.content input[type="submit"]:hover {
+  background: #3867d6;
+}
+
+/* Edit Container */
+.editContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(4px);
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.editForm {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.editForm input[type="text"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.editForm input[type="submit"] {
+  padding: 10px;
+  border: none;
+  background: #20bf6b;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.editForm input[type="submit"]:hover {
+  background: #26de81;
+}
+
+.editContainer button {
+  margin-top: 10px;
+  background: #eb3b5a;
+  padding: 10px 16px;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.editContainer button:hover {
+  background: #fc5c65;
+}
